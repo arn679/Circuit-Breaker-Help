@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Word Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Word Finder</h1>
+
+<p id="dictionarySize">Loading dictionary...</p>
+  
+<div class="input-row">
+    <label>Starting letter:</label>
+    <input id="startLetter" maxlength="1">
+</div>
+
+<div class="input-row">
+    <label>Contains letters:</label>
+    <input id="containsLetters">
+</div>
+  
+<div class="letterPicker">
+  <label>Available letters</label>
+  <p>Select the letters you want to use:</p>
+
+  <div id="letterBank"></div>
+  <p>Selected letters:</p>
+
+  <div id="selectedLetters">
+    No letters selected
+  </div>
+
+  <button id="clearLetters">Clear letters</button>
+
+</div>
+  
+<div class="input-row">
+    <label>Word length:</label>
+    <input id="wordLength" type="number">
+</div>
+
+<div class="row">
+    <label>
+        <input type="checkbox" id="excludeShortWords">
+        Exclude 1-, 2- and 3-letter words
+    </label>
+</div>
+  
+<div class="input-row">
+    <label>Pattern:</label>
+    <input id="pattern" placeholder="? for unknown letters">
+</div>
+  
+<div class="input-row">
+    <label>Maximum results:</label>
+    <input id="maxResults" type="number" value="100">
+</div>
+  
+<br>
+
+<button onclick="searchWords()">Search</button>
+
+<h2 id="count"></h2>
+
+<div id="results"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

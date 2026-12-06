@@ -1,0 +1,67 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.input-row {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.input-row label {
+    width: 150px;
+    text-align: right;
+    margin-right: 10px;
+}
+
+.input-row input {
+    width: 120px;
+}
+
+button {
+    padding: 8px 15px;
+}
+
+.letterPicker {
+    margin-top: 20px;
+    padding: 15px;
+    background: white;
+    border-radius: 10px;
+}
+
+#letterBank {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+    margin: 10px 0;
+}
+
+.letterButton {
+    padding: 10px 0;
+    font-size: 16px;
+    font-weight: bold;
+    border: 1px solid #999;
+    border-radius: 5px;
+    background: #e5efff;
+}
+
+#selectedLetters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 10px 0;
+}
+
+.selectedTile {
+    padding: 8px 12px;
+    background: #d5ead8;
+    border: 1px solid #7aaa80;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.row:has(#excludeShortWords) {
+    text-align: right;
+    margin-bottom: 15px;
+}
