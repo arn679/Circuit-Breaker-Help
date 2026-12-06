@@ -226,6 +226,14 @@ if (maxResults && results.length > maxResults) {
     results = results.slice(0, maxResults);
 }
 
+document.getElementById("count").innerHTML =
+    "Showing " + results.length +
+    " of " + totalResults + " words found";
+
+
+document.getElementById("results").innerHTML =
+    results.join("<br>");
+}
 
 // Register the service worker for offline use
 if ("serviceWorker" in navigator) {
@@ -239,13 +247,3 @@ if ("serviceWorker" in navigator) {
             });
     });
 }
-
-document.getElementById("count").innerHTML =
-    "Showing " + results.length +
-    " of " + totalResults + " words found";
-
-
-document.getElementById("results").innerHTML =
-    results.join("<br>");
-}
-
