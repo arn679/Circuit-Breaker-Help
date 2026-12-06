@@ -227,6 +227,19 @@ if (maxResults && results.length > maxResults) {
 }
 
 
+// Register the service worker for offline use
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js")
+            .then(registration => {
+                console.log("Service worker registered:", registration.scope);
+            })
+            .catch(error => {
+                console.log("Service worker registration failed:", error);
+            });
+    });
+}
+
 document.getElementById("count").innerHTML =
     "Showing " + results.length +
     " of " + totalResults + " words found";
@@ -235,3 +248,4 @@ document.getElementById("count").innerHTML =
 document.getElementById("results").innerHTML =
     results.join("<br>");
 }
+
