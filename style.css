@@ -62,7 +62,6 @@ button {
 }
 
 .row:has(#excludeShortWords) {
-    text-align: right;
-    padding-right: 25px;
+    text-align: left;
     margin-bottom: 15px;
 }
