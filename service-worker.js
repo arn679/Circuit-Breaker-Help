@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "circuit-breaker-help-v1";
+const CACHE_NAME = "circuit-breaker-help-v2";
 
 const APP_FILES = [
     "./",
